@@ -934,9 +934,22 @@ body.theme-academic .post-title {
   transition: color 0.2s ease;
 }
 
-body.theme-academic .post-title:hover {
+body.theme-academic a.post-title:hover {
   color: var(--accent) !important;
   filter: none;
+}
+
+/* Draft: title shown, not yet linked */
+body.theme-academic .post-title.is-draft {
+  color: var(--secondary) !important;
+  cursor: default;
+}
+
+body.theme-academic .post-tag-draft {
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--secondary);
+  font-weight: 500;
 }
 
 body.theme-academic .post-excerpt {
