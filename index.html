@@ -4,14 +4,23 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jie Hu (胡婕) - Academic Homepage</title>
-  <meta name="description" content="Jie Hu's academic homepage — Ph.D. student at Peking University.">
-  <meta name="keywords" content="Jie Hu, 胡婕, Peking University">
+  <title>Jie Hu (胡婕) — PhD Candidate, Peking University</title>
+  <meta name="description" content="Jie Hu is a PhD candidate at the Center for Data Science, Peking University, working on efficient and scalable large language models — efficient inference, agentic systems, RL infrastructure, and model–system co-design.">
+  <meta name="keywords" content="Jie Hu, 胡婕, Peking University, efficient LLM inference, MLSys, sparse attention, KV cache, agentic systems, RL infrastructure">
+  <meta name="author" content="Jie Hu">
+  <link rel="canonical" href="https://jessica-hujie.github.io/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jessica-hujie.github.io/">
+  <meta property="og:title" content="Jie Hu (胡婕) — PhD Candidate, Peking University">
+  <meta property="og:description" content="PhD candidate at the Center for Data Science, Peking University. Efficient and scalable large language models: efficient inference, agentic systems, RL infrastructure, and model–system co-design.">
+  <meta property="og:image" content="https://jessica-hujie.github.io/assets/img/personal.jpeg">
+  <meta name="twitter:card" content="summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
   <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
@@ -28,9 +37,12 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#about">About</a>
+          <a href="#news">News</a>
           <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
+          <a href="#teaching">Teaching</a>
           <a href="#awards">Awards</a>
+          <a href="blog/">Blog</a>
         </div>
         <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
           <i class="fa-solid fa-moon"></i>
@@ -42,59 +54,88 @@
   <div class="wrapper">
     <header class="sidebar">
       <div class="profile-card">
-        <a class="image avatar">
-          <img src="assets/img/personal.jpeg" alt="Jie Hu">
-        </a>
+        <span class="image avatar">
+          <img src="assets/img/personal.jpeg" alt="Portrait of Jie Hu">
+        </span>
 
         <h1 class="site-name">Jie Hu (胡婕)</h1>
-        <p class="site-description">Ph.D. Student, Peking University</p>
+        <p class="site-description">PhD Candidate</p>
+        <p class="site-affiliation">Center for Data Science, Peking University</p>
         <p class="site-email">hujie@stu.pku.edu.cn</p>
 
         <div class="social-icons">
-          <a href="mailto:hujie@stu.pku.edu.cn" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=heXd5MQAAAAJ&gmla=AOAOcb1tEdvF1L0cNhgN-mCvLal_XYuMMlIW4Bsw7OMLBHI2PeVywkROhB2gAoX0iO1cMZSS_PLdmAbgOdzO9KfFtkJjGCXIw9jtOZBhIGs" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-          <a href="https://github.com/jessica-hujie" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:hujie@stu.pku.edu.cn" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://scholar.google.com/citations?hl=en&user=heXd5MQAAAAJ" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i></a>
+          <a href="https://github.com/jessica-hujie" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
         </div>
+
       </div>
     </header>
 
     <section class="content">
       <!-- About -->
       <div class="section" id="about">
-        <h2 class="section-title">About Me</h2>
+        <h2 class="section-title">About</h2>
         <div class="section-body">
-          <p>Hello! I am <strong>Jie Hu (胡婕)</strong>, a third-year Ph.D. student at the <a href="https://www.ds.pku.edu.cn/">Center for Data Science, Peking University</a>. 
-            I am incredibly fortunate to be advised by <a href="http://faculty.bicmr.pku.edu.cn/~wenzw/">Prof. Zaiwen Wen</a> and <a href="https://kunyuan827.github.io/">Prof. Kun Yuan</a>. 
-            Previously, I obtained my B.S. in Applied Mathematics from Tongji University in 2023.</p>
-          <p>My research focuses on efficient architecture and inference for Large Langugae Models, Generative Models and Multimodal Large Language Models. I currently also work on AI for Math.</p>
-          <!-- <p><strong><a href="assets/cv/resume.pdf" target="_blank" rel="noopener">Download my CV</a></strong></p> -->
+          <p class="lead">
+            Hey, I'm <strong>Jie Hu</strong>, a PhD candidate at the
+            <a href="https://www.ds.pku.edu.cn/" target="_blank" rel="noopener">Center for Data Science, Peking University</a>,
+            where I am incredibly fortunate to be advised by
+            <a href="http://faculty.bicmr.pku.edu.cn/~wenzw/" target="_blank" rel="noopener">Prof. Zaiwen Wen</a> and
+            <a href="https://kunyuan827.github.io/" target="_blank" rel="noopener">Prof. Kun Yuan</a>.
+            Previously, I obtained my B.S. in Applied Mathematics from Tongji University in 2023.
+          </p>
+          <p class="lead">
+            My research lies at the intersection of machine learning algorithms and systems, focusing on
+            <strong>efficient and scalable large language models</strong>. I'm broadly interested in efficient
+            inference, agentic systems, RL infrastructure, and model–system co-design. I'm currently a research
+            intern at <strong>Tencent Hunyuan</strong>, working on algorithms and systems for efficient
+            large-scale LLM deployment.
+          </p>
+          <p class="lead">
+            Feel free to reach out via email—always happy to connect and exchange ideas!
+          </p>
         </div>
       </div>
 
-      <!-- Education -->
-      <div class="section" id="education">
-        <h2 class="section-title">Education</h2>
+      <!-- News -->
+      <div class="section" id="news">
+        <h2 class="section-title">News</h2>
         <div class="section-body">
-          <div class="card">
-            <div class="experience-item">
-              <img src="assets/img/institution.svg" alt="Peking University" class="institution-logo">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Peking University</strong>, Beijing</p>
-                <p class="exp-detail">Ph.D. in Data Science</p>
-                <p class="exp-period">2023.09 – Present</p>
-              </div>
-            </div>
-          </div>
-          <div class="card" style="margin-top: 16px;">
-            <div class="experience-item">
-              <img src="assets/img/institution.svg" alt="Tongji University" class="institution-logo">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Tongji University</strong>, Shanghai</p>
-                <p class="exp-detail">B.S. in Applied Mathematics</p>
-                <p class="exp-period">2019.09 – 2023.06</p>
-              </div>
-            </div>
-          </div>
+          <ul class="news-list">
+            <li>
+              <span class="news-date">2026.09</span>
+              <span class="news-text">Started as a research intern at <strong>Tencent Hunyuan</strong>, working on algorithms and systems for efficient large-scale LLM deployment.</span>
+            </li>
+            <li>
+              <span class="news-date">2026.09</span>
+              <span class="news-text"><strong>TierKV</strong> is accepted to <strong>EuroSys 2027</strong> — long-context on-device LLMs via predictive multi-tier KV caching.</span>
+            </li>
+            <li>
+              <span class="news-date">2026.05</span>
+              <span class="news-text"><strong>DFSAttn</strong> is accepted to <strong>ICML 2026</strong> — dynamic fine-grained sparse attention for faster video generation.</span>
+            </li>
+            <li>
+              <span class="news-date">2026.01</span>
+              <span class="news-text">Passed the doctoral qualifying exam and became a <strong>PhD candidate</strong>.</span>
+            </li>
+            <li>
+              <span class="news-date">2025.07</span>
+              <span class="news-text">Wrapped up a one-year research internship at <strong>Huawei 2012 Lab</strong>.</span>
+            </li>
+            <li>
+              <span class="news-date">2025.06</span>
+              <span class="news-text"><strong>CentroidKV</strong> is on arXiv, and later accepted to <strong>TMLR</strong> — online KV cache clustering for long-context LLM inference.</span>
+            </li>
+            <li>
+              <span class="news-date">2024.05</span>
+              <span class="news-text">Our work <strong>Distributed Bilevel Optimization with Communication Compression</strong> is accepted to <strong>ICML 2024</strong>.</span>
+            </li>
+            <li>
+              <span class="news-date">2023.09</span>
+              <span class="news-text">Started my PhD at the Center for Data Science, Peking University.</span>
+            </li>
+          </ul>
         </div>
       </div>
 
@@ -107,11 +148,15 @@
               <li>
                 <div class="pub-row">
                   <div class="pub-content">
+                    <span class="pub-venue">ICML 2026</span>
                     <div class="title">DFSAttn: Dynamic Fine-grained Sparse Attention for Efficient Video Generation</div>
                     <div class="author"><strong>Jie Hu</strong>, Zixiang Gao, Yutong He, Kun Yuan</div>
-                    <div class="periodical"><em><strong>International Conference on Machine Learning (ICML), 2026</strong></em></div>
+                    <div class="periodical">International Conference on Machine Learning (ICML), 2026</div>
                     <div class="links">
-                      <a href="#">Paper</a> / <a href="#">Code</a>
+                      <a class="pub-link" href="https://arxiv.org/abs/2605.23445" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+                      <a class="pub-link" href="https://arxiv.org/pdf/2605.23445" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+                      <a class="pub-link" href="https://github.com/jessica-hujie/DFSAttn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                      <span class="pub-stars" title="GitHub stars"><i class="fa-regular fa-star"></i> 15</span>
                     </div>
                   </div>
                 </div>
@@ -119,11 +164,29 @@
               <li>
                 <div class="pub-row">
                   <div class="pub-content">
+                    <span class="pub-venue">TMLR</span>
                     <div class="title">CentroidKV: Efficient Long-Context LLM Inference via KV Cache Clustering</div>
-                    <div class="author"><strong>Jie Hu*</strong>, Shengnan Wang*, Yutong He, Ping Gong, Jiawei Yi, Juncheng Zhang, Youhui Bai, Renhai Chen, Gong Zhang, Cheng Li, Kun Yuan</div>
-                    <div class="periodical"><em><strong>arXiv, 2025</strong></em></div>
+                    <div class="author"><strong>Jie Hu</strong>*, Shengnan Wang*, Yutong He, Ping Gong, Jiawei Yi, Juncheng Zhang, Youhui Bai, Renhai Chen, Gong Zhang, Cheng Li, Kun Yuan</div>
+                    <div class="periodical">Transactions on Machine Learning Research (TMLR), 2025</div>
                     <div class="links">
-                      <a href="#">Paper</a> / <a href="#">Code</a>
+                      <a class="pub-link" href="https://arxiv.org/abs/2506.11418" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+                      <a class="pub-link" href="https://arxiv.org/pdf/2506.11418" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+                      <a class="pub-link" href="https://github.com/jessica-hujie/CentroidKV" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                    <div class="pub-coauthor-note">* Equal contribution</div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="pub-row">
+                  <div class="pub-content">
+                    <span class="pub-venue">EuroSys 2027</span>
+                    <div class="title">TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching</div>
+                    <div class="author">Zhihao Shu, Md Musfiqur Rahman Sanim, <strong>Jie Hu</strong>, Kun Yuan, Minghai Qin, Gagan Agrawal, Wei Niu</div>
+                    <div class="periodical">European Conference on Computer Systems (EuroSys), 2027</div>
+                    <div class="links">
+                      <a class="pub-link" href="https://arxiv.org/abs/2609.21172" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+                      <a class="pub-link" href="https://arxiv.org/pdf/2609.21172" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
                     </div>
                   </div>
                 </div>
@@ -131,17 +194,24 @@
               <li>
                 <div class="pub-row">
                   <div class="pub-content">
+                    <span class="pub-venue">ICML 2024</span>
                     <div class="title">Distributed Bilevel Optimization with Communication Compression</div>
-                    <div class="author">Yutong He*, <strong>Jie Hu*</strong>, Xinmeng Huang, Songtao Lu, Bin Wang, Kun Yuan</div>
-                    <div class="periodical"><em><strong>International Conference on Machine Learning (ICML), 2024</strong></em></div>
+                    <div class="author">Yutong He*, <strong>Jie Hu</strong>*, Xinmeng Huang, Songtao Lu, Bin Wang, Kun Yuan</div>
+                    <div class="periodical">International Conference on Machine Learning (ICML), 2024</div>
                     <div class="links">
-                      <a href="#">Paper</a> / <a href="#">Code</a>
+                      <a class="pub-link" href="https://arxiv.org/abs/2405.18858" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+                      <a class="pub-link" href="https://arxiv.org/pdf/2405.18858" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
                     </div>
+                    <div class="pub-coauthor-note">* Equal contribution</div>
                   </div>
                 </div>
               </li>
             </ol>
           </div>
+          <p class="section-note">
+            For the full and most up-to-date list, see my
+            <a href="https://scholar.google.com/citations?hl=en&user=heXd5MQAAAAJ" target="_blank" rel="noopener">Google Scholar profile</a>.
+          </p>
         </div>
       </div>
 
@@ -149,17 +219,111 @@
       <div class="section" id="experience">
         <h2 class="section-title">Experience</h2>
         <div class="section-body">
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/institution.svg" alt="Huawei" class="institution-logo">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Huawei 2012 Lab</strong>, Beijing</p>
-                <p class="exp-detail">Research Intern</p>
-                <!-- <p class="exp-detail">Researched KV Cache bottleneck in long-context LLM inference; proposed an online KV Cache clustering framework. Implemented low-overhead block clustering and KV merging, maintaining model performance while reducing memory overhead, achieving 1.92&times; decoding speedup and 4&times; throughput improvement.</p> -->
-                <p class="exp-period">2024.08 – 2025.07</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="experience-item">
+                <img src="assets/img/institution.svg" alt="" class="institution-logo">
+                <div class="experience-content">
+                  <p class="exp-title"><strong>Tencent Hunyuan</strong>, Beijing</p>
+                  <p class="exp-detail">Research Intern — Efficient LLM Algorithms &amp; Systems</p>
+                  <p class="exp-period">2026.09 – Present</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="experience-item">
+                <img src="assets/img/institution.svg" alt="" class="institution-logo">
+                <div class="experience-content">
+                  <p class="exp-title"><strong>Huawei 2012 Lab</strong>, Beijing</p>
+                  <p class="exp-detail">Research Intern</p>
+                  <p class="exp-period">2024.08 – 2025.07</p>
+                </div>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="experience-item">
+                <img src="assets/img/institution.svg" alt="" class="institution-logo">
+                <div class="experience-content">
+                  <p class="exp-title"><strong>Peking University</strong>, Beijing</p>
+                  <p class="exp-detail">Ph.D. in Data Science · Center for Data Science</p>
+                  <p class="exp-period">2023.09 – Present</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="experience-item">
+                <img src="assets/img/institution.svg" alt="" class="institution-logo">
+                <div class="experience-content">
+                  <p class="exp-title"><strong>Tongji University</strong>, Shanghai</p>
+                  <p class="exp-detail">B.S. in Applied Mathematics</p>
+                  <p class="exp-period">2019.09 – 2023.06</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--
+        ===========================================================================
+        TALKS — placeholder. To enable:
+          1. Delete this comment opener and the closing marker below the section.
+          2. Replace the sample <li> with your real talks (dates as YYYY.MM).
+          3. Add  <a href="#talks">Talks</a>  to the .nav-links block up top.
+        ===========================================================================
+      <div class="section" id="talks">
+        <h2 class="section-title">Talks</h2>
+        <div class="section-body">
+          <ul class="talk-list">
+            <li>
+              <span class="talk-date">2026.07</span>
+              <span>
+                <span class="talk-title">Dynamic Fine-grained Sparse Attention for Efficient Video Generation</span><br>
+                <span class="talk-host">ICML 2026, Poster Session</span>
+              </span>
+            </li>
+            <li>
+              <span class="talk-date">2025.10</span>
+              <span>
+                <span class="talk-title">Efficient Long-Context LLM Inference via KV Cache Clustering</span><br>
+                <span class="talk-host">Invited talk, Reading Group Name</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+        === end TALKS placeholder ===
+      -->
+
+      <!-- Teaching -->
+      <div class="section" id="teaching">
+        <h2 class="section-title">Teaching</h2>
+        <div class="section-body">
+          <ul class="teaching-list">
+            <li>
+              <span class="teaching-period">2026 Fall at PKU</span>
+              <span>
+                <span class="teaching-course">Foundation Models: Theory and Applications</span><br>
+                <span class="teaching-role">Teaching Assistant</span>
+              </span>
+            </li>
+            <li>
+              <span class="teaching-period">2025 Spring at PKU</span>
+              <span>
+                <span class="teaching-course"><a href="https://kunyuan827.github.io/llm2025/" target="_blank" rel="noopener">Introduction to Foundation Models</a></span><br>
+                <span class="teaching-role">Teaching Assistant</span>
+              </span>
+            </li>
+          </ul>
         </div>
       </div>
 
@@ -171,28 +335,28 @@
             <div class="award-item">
               <span class="award-icon"><i class="fa-solid fa-award"></i></span>
               <div>
-                <div class="award-text"><strong>Merit Student, Peking University</strong></div>
+                <div class="award-text"><strong>Merit Student</strong>, Peking University</div>
                 <div class="award-year">2024</div>
               </div>
             </div>
             <div class="award-item">
               <span class="award-icon"><i class="fa-solid fa-award"></i></span>
               <div>
-                <div class="award-text"><strong>Industrial Bank Scholarship, Peking University</strong></div>
+                <div class="award-text"><strong>Industrial Bank Scholarship</strong>, Peking University</div>
                 <div class="award-year">2024</div>
               </div>
             </div>
             <div class="award-item">
               <span class="award-icon"><i class="fa-solid fa-award"></i></span>
               <div>
-                <div class="award-text"><strong>Outstanding Student, Tongji University</strong></div>
+                <div class="award-text"><strong>Outstanding Student</strong>, Tongji University</div>
                 <div class="award-year">2021, 2022</div>
               </div>
             </div>
             <div class="award-item">
               <span class="award-icon"><i class="fa-solid fa-award"></i></span>
               <div>
-                <div class="award-text"><strong>First-class Scholarship, Tongji University</strong></div>
+                <div class="award-text"><strong>First-class Scholarship</strong>, Tongji University</div>
                 <div class="award-year">2021, 2022</div>
               </div>
             </div>
@@ -203,12 +367,16 @@
 
     <footer class="site-footer">
       <p>
-        &copy; 2026 Jie Hu. All rights reserved.
+        &copy; 2026 Jie Hu. Last updated September 2026.
         <br>
-        <span class="template-credit">Inspired by <a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a></span>
+        <span class="template-credit">Inspired by <a href="https://github.com/wzsyyh/luka-homepage-template" target="_blank" rel="noopener">Luka Homepage Template</a></span>
       </p>
     </footer>
   </div>
+
+  <button id="backToTop" class="back-to-top" title="Back to top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
 
   <script src="assets/js/main.js"></script>
 </body>
